@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS app_comments (id TEXT PRIMARY KEY, client_id TEXT, entity_type TEXT, entity_id TEXT, stage TEXT, cycle INTEGER DEFAULT 0, body TEXT, lang TEXT, text_ar TEXT, text_en TEXT, tr_state TEXT DEFAULT 'waiting', source TEXT, edited INTEGER DEFAULT 0, engine TEXT, author TEXT, author_role TEXT, site TEXT, line TEXT, created_at TEXT);
